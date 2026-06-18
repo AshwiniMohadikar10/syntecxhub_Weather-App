@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+
+
+<link rel="stylesheet" href="App.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+</head>
+<body>
+
+<div class="weather-card">
+
+<!-- Theme Toggle -->
+
+<div class="dark-lightmode">
+
+    <input type="checkbox" id="theme">
+
+    <label for="theme" class="toggle">
+        <span class="sun">🌤️</span>
+        <span class="moon">🌙</span>
+    </label>
+
+</div>
+
+<div class="dashboard">
+
+    <!-- LEFT PANEL -->
+
+    <div class="left-panel">
+
+        <div class="date-box">
+
+            <h1 class="day">Monday</h1>
+
+            <p class="date">18 September 2023</p>
+
+        </div>
+
+        <div class="weather-main">
+
+            <img
+                src="images/clear-sky.png"
+                alt="Weather Icon"
+                class="weather-icon">
+
+            <h2 class="temp">27°C</h2>
+
+            <p class="description">
+                Clear Sky
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+
+    <div class="right-panel">
+
+        <!-- Search -->
+
+        <div class="search">
+
+            <input
+                type="text"
+                id="city"
+                placeholder="Search Location"
+                spellcheck="false">
+
+            <button id="searchbtn">
+                Search
+            </button>
+
+        </div>
+
+        <!-- Details -->
+
+        <div class="weather-details">
+
+            <div class="detail-row">
+                <span><i class="fa-solid fa-location-dot"></i> City</span>
+                <span class="city-name">Nagpur</span>
+            </div>
+
+            <div class="detail-row">
+                <span><i class="fa-solid fa-droplet"></i> Humidity</span>
+                <span class="humidity">76%</span>
+            </div>
+
+            <div class="detail-row">
+                <span><i class="fa-solid fa-wind"></i> Wind Speed</span>
+                <span class="wind">12 km/h</span>
+            </div>
+
+            <div class="detail-row">
+                <span><i class="fa-solid fa-temperature-three-quarters"></i> Feels Like</span>
+                <span class="feelslike">30°C</span>
+            </div>
+
+            <div class="detail-row">
+                
+                <span><i class="fa-solid fa-earth-asia"></i> Country</span>
+                <span class="country">India</span>
+            </div>
+
+            <div class="detail-row">
+                <span> <i class="fa-regular fa-clock"></i> Local Time</span>
+                <span class="localtime">--</span>
+            </div>
+
+        </div>
+
+        <!-- Forecast -->
+
+        <div class="forecast">
+
+            <div class="forecast-card">
+
+                <img
+                    src=""
+                    class="tomorrow-icon"
+                    alt="Forecast">
+
+          
+                <p class="forecast-day">
+                    Tomorrow
+                </p>
+
+                <p class="tomorrow-condition">
+                    Loading...
+                </p>
+
+                <p class="tomorrow-temp">
+                    --°C
+                </p>
+            
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
